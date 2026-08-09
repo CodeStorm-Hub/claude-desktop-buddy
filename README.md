@@ -163,6 +163,7 @@ src/
   stats.h        — NVS-backed stats, settings, owner, species choice
 characters/      — example GIF character packs
 tools/           — generators and converters
+mobile/          — Flutter Android/iOS buddy (BLE peripheral); see mobile/README.md
 ```
 
 ## Availability
